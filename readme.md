@@ -37,3 +37,15 @@ Si el nombre del cliente ya existe en el mapa, el servidor envia un mensaje de r
 ## v4
 
 Si un cliente escribe la palabra "BYE" saldrá del cliente y se cerrará la conexión con el servidor. El servidor eliminará al cliente del mapa de clientes conectados y notificará a los demás clientes que el cliente se ha desconectado.
+
+## v5
+
+Si un cliente escribe la palabra "WHO" el servidor enviará al cliente una lista de los nombres de los clientes conectados actualmente. El cliente muestra esta lista por consola.
+
+## v6
+
+Se implementa una interfaz gráfica de usuario (GUI) para el cliente utilizando JavaFX. 
+
+## v7
+
+Se notifica al cliente cuando un cliente se conecta o desconecta del servidor.
